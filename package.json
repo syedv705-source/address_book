@@ -1,0 +1,20 @@
+{
+  "name": "internship-address-book",
+  "version": "1.0.0",
+  "description": "Full-Stack Address Book Management System with React, Node.js & MySQL",
+  "scripts": {
+    "dev:backend": "cd backend && node server.js",
+    "dev:frontend": "cd frontend/frontend && npm run dev",
+    "build:frontend": "cd frontend/frontend && npm run build",
+    "db:migrate": "node database/run_migration.js"
+  },
+  "keywords": [
+    "react",
+    "nodejs",
+    "mysql",
+    "address-book",
+    "internship"
+  ],
+  "author": "Internship Batch",
+  "license": "ISC"
+}
